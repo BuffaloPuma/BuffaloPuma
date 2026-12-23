@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hello world, I'm BuffaloPuma
 
-<!--
-**BuffaloPuma/BuffaloPuma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Always tinkering. Computer science student.
 
-Here are some ideas to get you started:
+I'm a computer science student. Writing software, learning in public. Writing from Raleigh, US.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Fun fact
+
+- ⚡ My side projects have side projects.
+
+## These days
+
+- 🔨 Building a small CLI tool
+- 🧪 Exploring clean code
+- 📚 Learning Java and Rust
+
+## Curious about
+
+- performance
+- developer tooling
+- open source
+
+## Things I build with
+
+- Java
+- Rust & Linux
+- JavaScript & Node.js
+- Kotlin & Android
+- C & Linux
+
+## Who am I
+
+- 🔭 Currently building a Rust rewrite of something
+- ⚡ Enjoys cooking
